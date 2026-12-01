@@ -2,4 +2,4 @@ __pycache__/
 .claude/.pronto-bloqueios
 *.pyc
 guia/assets/*.codex.log
-guia/assets/*.png
+guia/assets/# *.png
