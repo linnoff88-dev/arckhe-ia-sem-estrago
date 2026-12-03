@@ -152,4 +152,4 @@ El hook funcionó de verdad en Claude Code 2.1.326, con la suscripción, el 17/1
 
 Charla «Rethinking Claude Code Best Practices», de Lydia Hallie (equipo de Claude Code, Anthropic, AI Engineer): https://www.youtube.com/watch?v=vlfCjWuv4es. Sintaxis verificada en la documentación oficial de Claude Code (permissions, sandboxing, hooks, auto mode) el 17/11/2026. El estudio del 14 % y el 89 % solo se mostró en la charla. Resumen de terceros de la misma charla, que inspiró el bloqueo de conectores y el «listo» para texto: «Anthropic Engineer Explains: The New Way to Use Claude Code», de Nate Herk (PDF); verificamos cada punto en la documentación antes de incluirlo en el kit.
 
-Gratis en [ARCKHÉ AI](https://ARCKHÉ AI), directamente en internet. Licencia MIT.
+Gratis en [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/), directamente en internet. Licencia MIT.

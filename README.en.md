@@ -152,4 +152,4 @@ The hook ran for real in Claude Code 2.1.326, using the subscription, on 11/17/2
 
 Talk: “Rethinking Claude Code Best Practices,” by Lydia Hallie (Claude Code team, Anthropic, AI Engineer): https://www.youtube.com/watch?v=vlfCjWuv4es. Syntax checked against the official Claude Code documentation (permissions, sandboxing, hooks, auto mode) on 11/17/2026. The 14% and 89% study was only shown in the talk. A third-party summary of the same talk, which inspired the connector block and the text “done” check: “Anthropic Engineer Explains: The New Way to Use Claude Code,” by Nate Herk (PDF); we checked every item against the documentation before adding it to the kit.
 
-Free at [ARCKHÉ AI](https://ARCKHÉ AI), available online. MIT License.
+Free at [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/), available online. MIT License.
