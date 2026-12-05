@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![No-Damage AI](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-sem-estrago/
+[![No-Damage AI](https://linnoff88-dev.github.io/arckhe-ia-sem-estrago/guia/)](https://linnoff88-dev.github.io/arckhe-ia-sem-estrago/
 
 **AI works on its own without damaging anything you can’t undo.** Based on the official Claude Code documentation and recommendations from Anthropic’s engineers. You give it a task and go do something else. When you come back, the task is done and tested. No folders have been deleted, no passwords have been read, and Claude didn’t say “done” before it was ready.
 

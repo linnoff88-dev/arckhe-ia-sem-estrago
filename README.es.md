@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![IA sin daños](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-sem-estrago/
+[![IA sin daños](https://linnoff88-dev.github.io/arckhe-ia-sem-estrago/guia/)](https://linnoff88-dev.github.io/arckhe-ia-sem-estrago/
 
 **La IA trabaja sola y no estropea lo que no tiene vuelta atrás.** Basado en la documentación oficial de Claude Code y en las recomendaciones de los ingenieros de Anthropic. Le pides la tarea y te ocupas de otra cosa. Cuando vuelves, ya está hecha y probada. No se ha borrado ninguna carpeta, no se ha leído ninguna contraseña y Claude no ha dicho «listo» antes de tiempo.
 
