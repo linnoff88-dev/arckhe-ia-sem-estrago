@@ -152,4 +152,4 @@ O hook rodou de verdade no Claude Code 2.1.326, pela assinatura, em 17/11/2026. 
 
 Palestra "Rethinking Claude Code Best Practices", de Lydia Hallie (time do Claude Code, Anthropic, AI Engineer): https://www.youtube.com/watch?v=vlfCjWuv4es. Sintaxe conferida na documentação oficial do Claude Code (permissions, sandboxing, hooks, auto mode) em 17/11/2026. O estudo dos 14% e 89% foi só mostrado na palestra. Resumo de terceiros da mesma palestra, que inspirou a trava de conectores e o "pronto" de texto: "Anthropic Engineer Explains: The New Way to Use Claude Code", de Nate Herk (PDF); conferimos cada item na documentação antes de pôr no kit.
 
-Grátis no [https://linnoff88-dev.github.io/arckhe-ia-sem-estrago](https://linnoff88-dev.github.io/arckhe-ia-sem-estrago/guia/index.html), direto na internet. Licença MIT.
+Grátis no [https://linnoff88-dev.github.io/arckhe-ia-sem-estrago/](https://linnoff88-dev.github.io/arckhe-ia-sem-estrago/guia/index.html), direto na internet. Licença MIT.
